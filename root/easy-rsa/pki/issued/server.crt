@@ -2,31 +2,31 @@ Certificate:
     Data:
         Version: 3 (0x2)
         Serial Number:
-            27:77:02:f1:14:fd:ea:9d:dd:8c:a7:21:2d:a1:e6:d2
+            9a:8c:74:33:f1:75:56:a0:7c:a7:cb:34:5f:0f:f9:cd
         Signature Algorithm: ecdsa-with-SHA512
         Issuer: CN=Dmitrii Fediuk
         Validity
-            Not Before: Jul 17 12:01:02 2024 GMT
-            Not After : Oct 20 12:01:02 2026 GMT
+            Not Before: Dec 16 11:01:15 2026 GMT
+            Not After : Jul 14 11:01:15 2034 GMT
         Subject: CN=server
         Subject Public Key Info:
             Public Key Algorithm: id-ecPublicKey
                 Public-Key: (384 bit)
                 pub:
-                    04:01:22:e8:dc:b1:d0:d3:c9:e8:45:8e:fe:93:ad:
-                    3b:80:cb:b1:1f:01:b6:55:7a:1c:f7:8d:d7:80:b7:
-                    46:42:52:dd:74:ad:79:1f:53:e9:47:b7:28:ad:fb:
-                    c5:2f:42:a1:c3:88:08:39:43:d8:ce:c9:95:c0:ab:
-                    13:97:ad:4f:7d:d1:eb:8d:d9:ed:b1:66:c6:19:ff:
-                    85:cb:42:80:9c:7b:ca:f9:79:66:e7:fe:48:de:0f:
-                    f6:77:40:31:5e:a7:44
+                    04:40:44:4d:e8:b3:34:da:92:c2:e5:12:bc:eb:19:
+                    4d:13:e0:26:7f:d1:76:f4:00:16:e6:2a:83:7c:fa:
+                    65:a0:ab:a4:aa:d2:dd:d9:95:27:37:1c:fa:a5:50:
+                    ed:75:8e:98:c5:18:8b:68:3d:90:ae:1c:a2:66:82:
+                    e5:70:15:ee:c9:d4:2e:f7:ed:63:70:aa:ce:10:ee:
+                    b0:bd:40:cd:83:7c:bf:06:26:91:40:ca:3f:49:c3:
+                    86:a7:da:c6:bd:55:07
                 ASN1 OID: secp384r1
                 NIST CURVE: P-384
         X509v3 extensions:
             X509v3 Basic Constraints: 
                 CA:FALSE
             X509v3 Subject Key Identifier: 
-                5B:72:8B:A5:81:B4:E8:FC:20:EF:DC:15:A1:AF:8B:94:90:2B:32:FD
+                8D:96:47:53:80:0B:C4:8C:3E:20:11:A1:9D:E5:6E:85:F5:5B:17:9B
             X509v3 Authority Key Identifier: 
                 keyid:E2:6A:75:A1:2D:1E:96:A8:74:67:E5:A0:E6:75:69:93:17:96:72:F5
                 DirName:/CN=Dmitrii Fediuk
@@ -39,23 +39,23 @@ Certificate:
                 DNS:server
     Signature Algorithm: ecdsa-with-SHA512
     Signature Value:
-        30:65:02:30:17:7f:f0:ed:8f:d5:eb:fe:31:42:da:2f:b4:f3:
-        bc:a8:53:fa:d0:d9:08:bd:fa:56:5a:06:24:12:d1:13:0d:eb:
-        4e:63:c9:89:16:58:1a:b0:ef:fa:02:4a:2a:55:b4:00:02:31:
-        00:89:06:ef:16:d0:ce:4e:da:b4:15:6a:db:3d:0c:53:f4:39:
-        94:87:c5:fc:f8:39:63:d4:6e:87:cb:70:b2:f8:16:27:fd:b5:
-        64:6d:ef:d2:0d:97:c5:e7:37:27:3b:c4:bc
+        30:64:02:30:18:d5:ec:b6:5c:69:10:76:9e:45:a7:e4:6e:c6:
+        39:21:6b:c9:5c:ed:67:42:05:39:87:a9:68:fc:7b:80:cd:5f:
+        10:72:f6:50:68:59:e5:25:fb:d3:7f:0b:36:b4:b5:2b:02:30:
+        6f:d8:8f:9e:43:87:8a:db:e2:98:3a:4a:30:e0:8b:95:e7:cd:
+        ca:87:c7:06:f7:50:89:49:45:a3:36:86:63:02:e2:ff:61:07:
+        12:99:1a:1c:27:e0:d1:b9:df:66:9e:25
 -----BEGIN CERTIFICATE-----
-MIICHjCCAaSgAwIBAgIQJ3cC8RT96p3djKchLaHm0jAKBggqhkjOPQQDBDAZMRcw
-FQYDVQQDDA5EbWl0cmlpIEZlZGl1azAeFw0yNDA3MTcxMjAxMDJaFw0yNjEwMjAx
-MjAxMDJaMBExDzANBgNVBAMMBnNlcnZlcjB2MBAGByqGSM49AgEGBSuBBAAiA2IA
-BAEi6Nyx0NPJ6EWO/pOtO4DLsR8BtlV6HPeN14C3RkJS3XSteR9T6Ue3KK37xS9C
-ocOICDlD2M7JlcCrE5etT33R643Z7bFmxhn/hctCgJx7yvl5Zuf+SN4P9ndAMV6n
-RKOBuDCBtTAJBgNVHRMEAjAAMB0GA1UdDgQWBBRbcoulgbTo/CDv3BWhr4uUkCsy
-/TBUBgNVHSMETTBLgBTianWhLR6WqHRn5aDmdWmTF5Zy9aEdpBswGTEXMBUGA1UE
-AwwORG1pdHJpaSBGZWRpdWuCFC2ujDEpJikzAMP3kVXdUrkzF6brMBMGA1UdJQQM
-MAoGCCsGAQUFBwMBMAsGA1UdDwQEAwIFoDARBgNVHREECjAIggZzZXJ2ZXIwCgYI
-KoZIzj0EAwQDaAAwZQIwF3/w7Y/V6/4xQtovtPO8qFP60NkIvfpWWgYkEtETDetO
-Y8mJFlgasO/6AkoqVbQAAjEAiQbvFtDOTtq0FWrbPQxT9DmUh8X8+Dlj1G6Hy3Cy
-+BYn/bVkbe/SDZfF5zcnO8S8
+MIICHjCCAaWgAwIBAgIRAJqMdDPxdVagfKfLNF8P+c0wCgYIKoZIzj0EAwQwGTEX
+MBUGA1UEAwwORG1pdHJpaSBGZWRpdWswHhcNMjYxMjE2MTEwMTE1WhcNMzQwNzE0
+MTEwMTE1WjARMQ8wDQYDVQQDDAZzZXJ2ZXIwdjAQBgcqhkjOPQIBBgUrgQQAIgNi
+AARARE3oszTaksLlErzrGU0T4CZ/0Xb0ABbmKoN8+mWgq6Sq0t3ZlSc3HPqlUO11
+jpjFGItoPZCuHKJmguVwFe7J1C737WNwqs4Q7rC9QM2DfL8GJpFAyj9Jw4an2sa9
+VQejgbgwgbUwCQYDVR0TBAIwADAdBgNVHQ4EFgQUjZZHU4ALxIw+IBGhneVuhfVb
+F5swVAYDVR0jBE0wS4AU4mp1oS0elqh0Z+Wg5nVpkxeWcvWhHaQbMBkxFzAVBgNV
+BAMMDkRtaXRyaWkgRmVkaXVrghQtrowxKSYpMwDD95FV3VK5Mxem6zATBgNVHSUE
+DDAKBggrBgEFBQcDATALBgNVHQ8EBAMCBaAwEQYDVR0RBAowCIIGc2VydmVyMAoG
+CCqGSM49BAMEA2cAMGQCMBjV7LZcaRB2nkWn5G7GOSFryVztZ0IFOYepaPx7gM1f
+EHL2UGhZ5SX7038LNrS1KwIwb9iPnkOHitvimDpKMOCLlefNyofHBvdQiUlFozaG
+YwLi/2EHEpkaHCfg0bnfZp4l
 -----END CERTIFICATE-----
